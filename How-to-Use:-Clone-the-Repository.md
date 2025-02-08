@@ -10,11 +10,11 @@ If you have Git installed, you can clone the repository using the terminal or co
 
 ```bash
 # Open a terminal (Command Prompt, PowerShell, or Git Bash)
-# Run the following command (replace `your-username` and `repo-name` with actual GitHub details)
-git clone https://github.com/babafun/BaseScrambler.git
+# Run the following command:
+git clone https://github.com/babafun/BaseScrambler-Project.git
 
 # Navigate into the project folder
-cd repo-name
+cd "BaseScrambler-Project"
 ```
 
 You now have a local copy of the repository!
