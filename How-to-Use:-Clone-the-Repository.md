@@ -32,7 +32,7 @@ If you have [GitHub Desktop](https://desktop.github.com/) installed, follow thes
 3. In the **URL tab**, enter:
 
    ```text
-   https://github.com/your-username/repo-name.git
+   https://github.com/babafun/BaseScrambler-Project.git
    ```
 
 4. Choose a local folder to save the repository.
